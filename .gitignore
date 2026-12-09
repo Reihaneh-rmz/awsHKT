@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+frontend/dist/
+build/
+data/
+*.db
+.env
+credentials
+**/credentials
+__pycache__/
+.pytest_cache/
+.DS_Store

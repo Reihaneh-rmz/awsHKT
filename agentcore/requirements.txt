@@ -1,0 +1,4 @@
+bedrock-agentcore
+boto3
+jsonschema
+aws-opentelemetry-distro

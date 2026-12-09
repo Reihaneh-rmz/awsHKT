@@ -1,0 +1,7 @@
+boto3
+fastapi
+uvicorn[standard]
+python-multipart
+jsonschema
+pytest
+httpx

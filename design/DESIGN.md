@@ -1,0 +1,4 @@
+# Visual direction
+Approved concept direction: black and metallic gold particle globe, futuristic JARVIS-like interface, smooth controls, real live agent steps, case folders, service explorer and news. SVGs are reconstructed visual references, not pixel-identical copies of earlier inline concepts.
+Colors: background #050608, surface #0D0F12, elevated #15171B, gold #D4AF67, light #F5DEAC, muted #8F7446, text #F4F0E8, secondary #A5A29B, success #63CDA5, warning #E8B65C, error #E86D78. Thin gold borders, restrained glow, generous space, responsive and RTL.
+Home: centered particle globe, prompt, attach/mic/send, Explore Services and My Cases. Case: left nav, central roadmap and document analysis, right evidence and activity. Document: original and reference side-by-side, issue overlays, explanation and actions. News: filters, source/date, relevance and save. Test Lab: scenario cards, actual assertions and trace.

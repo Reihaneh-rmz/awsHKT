@@ -1,0 +1,28 @@
+{
+  "service_directory": "https://u.ae/en/Services-Directory",
+  "official": [
+    "https://icp.gov.ae/",
+    "https://www.gdrfad.gov.ae/",
+    "https://www.mohre.gov.ae/",
+    "https://www.mofa.gov.ae/",
+    "https://www.mohesr.gov.ae/",
+    "https://www.khda.gov.ae/",
+    "https://www.rta.ae/",
+    "https://dubailand.gov.ae/",
+    "https://invest.dubai.ae/",
+    "https://tax.gov.ae/",
+    "https://www.dubaipolice.gov.ae/",
+    "https://www.dha.gov.ae/",
+    "https://www.tamm.abudhabi/"
+  ],
+  "news": [
+    "https://www.wam.ae/",
+    "https://mediaoffice.ae/",
+    "https://www.mediaoffice.abudhabi/",
+    "https://www.thenationalnews.com/",
+    "https://gulfnews.com/",
+    "https://www.khaleejtimes.com/",
+    "https://www.reuters.com/"
+  ],
+  "verification": "Discovery seeds only; exact pages and current facts require verification."
+}

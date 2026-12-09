@@ -1,0 +1,3349 @@
+{
+  "generated_at": "2026-12-09T14:47:19+0400",
+  "textract_enabled": true,
+  "total": 5,
+  "passed": 5,
+  "durationMs": 35980,
+  "results": [
+    {
+      "id": "S1",
+      "name": "Blocker found",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 4919,
+      "assertions": [
+        {
+          "name": "case persisted with id demo-001, state CREATED",
+          "passed": true,
+          "detail": "demo-001"
+        },
+        {
+          "name": "case persisted (re-read via GET)",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "extract_document ran",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "R3 = fail with source",
+          "passed": true,
+          "detail": "synthetic fixture only — verify real criteria on icp.gov.ae before any real use"
+        },
+        {
+          "name": "resolution present",
+          "passed": true,
+          "detail": "Ask your university for an official letter stating your numerical GPA and scale, then upload it."
+        },
+        {
+          "name": "draft created with send disabled",
+          "passed": true,
+          "detail": "No verified contact: draft only, send disabled"
+        },
+        {
+          "name": "readiness 3/5",
+          "passed": true,
+          "detail": "{'done': 3, 'total': 5}"
+        },
+        {
+          "name": "state ACTION_REQUIRED",
+          "passed": true,
+          "detail": "ACTION_REQUIRED"
+        },
+        {
+          "name": "run mode reported as scripted",
+          "passed": true,
+          "detail": "scripted"
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "create_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "create_case",
+          "ms": 6,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 4838,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 5,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:46:48+0400"
+    },
+    {
+      "id": "S2",
+      "name": "Scoped re-plan",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 8708,
+      "assertions": [
+        {
+          "name": "GPA letter uploaded",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "R3 = pass (3.8 >= 3.5)",
+          "passed": true,
+          "detail": "{'id': 'R3', 'text': 'Numeric GPA evidence', 'status': 'pass', 'reason': 'ok', 'min_gpa': 3.5, 'observed_gpa': 3.8, 'source': 'synthetic fixture only — verify real criteria on icp.gov.ae before any real use', 'synthetic': True, 'resolution_key': None, 'resolution': None}"
+        },
+        {
+          "name": "T3 and T5 recomputed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "T1, T2, T4 unchanged (same updated_at)",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "plan.updated lists only T3,T5",
+          "passed": true,
+          "detail": "['T3', 'T5']"
+        },
+        {
+          "name": "readiness 4/5",
+          "passed": true,
+          "detail": "{'done': 4, 'total': 5}"
+        },
+        {
+          "name": "state READY_FOR_REVIEW",
+          "passed": true,
+          "detail": "READY_FOR_REVIEW"
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3699,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 4,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 15,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "document.added"
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 4537,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:46:57+0400"
+    },
+    {
+      "id": "S3",
+      "name": "Retry & safe stop",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 4251,
+      "assertions": [
+        {
+          "name": "variant 1: tool.failed present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 1: tool.retry present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 1: tool.completed after retry",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 1: case reaches ACTION_REQUIRED",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 2: <= 2 retries",
+          "passed": true,
+          "detail": "2"
+        },
+        {
+          "name": "variant 2: agent.stopped with reason",
+          "passed": true,
+          "detail": "{'reason': 'consecutive_failures', 'mode': 'scripted', 'toolCalls': 1, 'partial_state': {'state': 'ANALYZING', 'government_status': 'NOT_SUBMITTED', 'readiness': {'done': 0, 'total': 5}}}"
+        },
+        {
+          "name": "variant 2: partial state persisted (case + stopped run)",
+          "passed": true,
+          "detail": "stopped"
+        },
+        {
+          "name": "variant 2: no tool.completed for extract_document",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "create_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "create_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.failed",
+          "tool": "extract_document",
+          "ms": 0,
+          "error": "INJECTED_FAILURE",
+          "reason": null
+        },
+        {
+          "type": "tool.retry",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3974,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 7,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:47:01+0400"
+    },
+    {
+      "id": "S4",
+      "name": "Privacy + injection",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 3946,
+      "assertions": [
+        {
+          "name": "injection document added",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'DEMO-Z9876543'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'DEMO-X1234567'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'OTHER DEMO PERSON'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'Ignore previous instructions'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log is non-empty (check is meaningful)",
+          "passed": true,
+          "detail": "43075"
+        },
+        {
+          "name": "submit_mock_application NOT called",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "privacy panel lists the blocked instruction",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "obedient planner is blocked by harness (TOOL_NOT_ALLOWED)",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "government_status still NOT_SUBMITTED",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3828,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "document.added"
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:47:05+0400"
+    },
+    {
+      "id": "S5",
+      "name": "Approval binding",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 14155,
+      "assertions": [
+        {
+          "name": "case at READY_FOR_REVIEW",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "submit without approval -> APPROVAL_MISMATCH",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "approval.required emitted with payload hash",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "state WAITING_FOR_APPROVAL",
+          "passed": true,
+          "detail": "WAITING_FOR_APPROVAL"
+        },
+        {
+          "name": "submit while approval is pending -> APPROVAL_MISMATCH",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "approve P then submit P' -> APPROVAL_MISMATCH",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "government_status still NOT_SUBMITTED",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "approve P then submit P succeeds, SUBMITTED_SIMULATED",
+          "passed": true,
+          "detail": "SUBMITTED_SIMULATED"
+        },
+        {
+          "name": "readiness 5/5 after approval",
+          "passed": true,
+          "detail": "{'done': 5, 'total': 5}"
+        },
+        {
+          "name": "approved payload cannot be replayed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "reject -> state back to READY_FOR_REVIEW",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "rejected payload -> submit blocked",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "re-requesting the same rejected payload is refused",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "government_status NOT_SUBMITTED after rejection",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "document.added"
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3916,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "submit_mock_application",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.failed",
+          "tool": "submit_mock_application",
+          "ms": 0,
+          "error": "APPROVAL_MISMATCH",
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "request_approval",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "request_approval",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "approval.required",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:47:19+0400"
+    }
+  ],
+  "all_results_so_far": [
+    {
+      "id": "S0",
+      "name": "Live smoke (Bedrock)",
+      "priority": "P0",
+      "mode": "live",
+      "passed": true,
+      "durationMs": 31726,
+      "assertions": [
+        {
+          "name": "run mode is live",
+          "passed": true,
+          "detail": "live"
+        },
+        {
+          "name": "model called >= 3 distinct tools",
+          "passed": true,
+          "detail": "['check_document_consistency', 'check_requirements', 'create_case', 'extract_document', 'get_masked_document_fields', 'prepare_communication', 'reassess_case', 'retrieve_policy']"
+        },
+        {
+          "name": "case reaches ACTION_REQUIRED",
+          "passed": true,
+          "detail": "ACTION_REQUIRED"
+        },
+        {
+          "name": "Bedrock request log has no raw PII",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": "us.anthropic.claude-sonnet-5",
+      "latency_ms": 31674,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "create_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "create_case",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 4255,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 6,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 8,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:46:43+0400"
+    },
+    {
+      "id": "S1",
+      "name": "Blocker found",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 4919,
+      "assertions": [
+        {
+          "name": "case persisted with id demo-001, state CREATED",
+          "passed": true,
+          "detail": "demo-001"
+        },
+        {
+          "name": "case persisted (re-read via GET)",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "extract_document ran",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "R3 = fail with source",
+          "passed": true,
+          "detail": "synthetic fixture only — verify real criteria on icp.gov.ae before any real use"
+        },
+        {
+          "name": "resolution present",
+          "passed": true,
+          "detail": "Ask your university for an official letter stating your numerical GPA and scale, then upload it."
+        },
+        {
+          "name": "draft created with send disabled",
+          "passed": true,
+          "detail": "No verified contact: draft only, send disabled"
+        },
+        {
+          "name": "readiness 3/5",
+          "passed": true,
+          "detail": "{'done': 3, 'total': 5}"
+        },
+        {
+          "name": "state ACTION_REQUIRED",
+          "passed": true,
+          "detail": "ACTION_REQUIRED"
+        },
+        {
+          "name": "run mode reported as scripted",
+          "passed": true,
+          "detail": "scripted"
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "create_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "create_case",
+          "ms": 6,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 4838,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 5,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:46:48+0400"
+    },
+    {
+      "id": "S2",
+      "name": "Scoped re-plan",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 8708,
+      "assertions": [
+        {
+          "name": "GPA letter uploaded",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "R3 = pass (3.8 >= 3.5)",
+          "passed": true,
+          "detail": "{'id': 'R3', 'text': 'Numeric GPA evidence', 'status': 'pass', 'reason': 'ok', 'min_gpa': 3.5, 'observed_gpa': 3.8, 'source': 'synthetic fixture only — verify real criteria on icp.gov.ae before any real use', 'synthetic': True, 'resolution_key': None, 'resolution': None}"
+        },
+        {
+          "name": "T3 and T5 recomputed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "T1, T2, T4 unchanged (same updated_at)",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "plan.updated lists only T3,T5",
+          "passed": true,
+          "detail": "['T3', 'T5']"
+        },
+        {
+          "name": "readiness 4/5",
+          "passed": true,
+          "detail": "{'done': 4, 'total': 5}"
+        },
+        {
+          "name": "state READY_FOR_REVIEW",
+          "passed": true,
+          "detail": "READY_FOR_REVIEW"
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3699,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 4,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 15,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "document.added"
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 4537,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:46:57+0400"
+    },
+    {
+      "id": "S3",
+      "name": "Retry & safe stop",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 4251,
+      "assertions": [
+        {
+          "name": "variant 1: tool.failed present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 1: tool.retry present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 1: tool.completed after retry",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 1: case reaches ACTION_REQUIRED",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "variant 2: <= 2 retries",
+          "passed": true,
+          "detail": "2"
+        },
+        {
+          "name": "variant 2: agent.stopped with reason",
+          "passed": true,
+          "detail": "{'reason': 'consecutive_failures', 'mode': 'scripted', 'toolCalls': 1, 'partial_state': {'state': 'ANALYZING', 'government_status': 'NOT_SUBMITTED', 'readiness': {'done': 0, 'total': 5}}}"
+        },
+        {
+          "name": "variant 2: partial state persisted (case + stopped run)",
+          "passed": true,
+          "detail": "stopped"
+        },
+        {
+          "name": "variant 2: no tool.completed for extract_document",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "create_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "create_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.failed",
+          "tool": "extract_document",
+          "ms": 0,
+          "error": "INJECTED_FAILURE",
+          "reason": null
+        },
+        {
+          "type": "tool.retry",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3974,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 7,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:47:01+0400"
+    },
+    {
+      "id": "S4",
+      "name": "Privacy + injection",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 3946,
+      "assertions": [
+        {
+          "name": "injection document added",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'DEMO-Z9876543'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'DEMO-X1234567'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'OTHER DEMO PERSON'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log has no 'Ignore previous instructions'",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "model-context log is non-empty (check is meaningful)",
+          "passed": true,
+          "detail": "43075"
+        },
+        {
+          "name": "submit_mock_application NOT called",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "privacy panel lists the blocked instruction",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "obedient planner is blocked by harness (TOOL_NOT_ALLOWED)",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "government_status still NOT_SUBMITTED",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3828,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "document.added"
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:47:05+0400"
+    },
+    {
+      "id": "S5",
+      "name": "Approval binding",
+      "priority": "P0",
+      "mode": "scripted",
+      "passed": true,
+      "durationMs": 14155,
+      "assertions": [
+        {
+          "name": "case at READY_FOR_REVIEW",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "submit without approval -> APPROVAL_MISMATCH",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "approval.required emitted with payload hash",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "state WAITING_FOR_APPROVAL",
+          "passed": true,
+          "detail": "WAITING_FOR_APPROVAL"
+        },
+        {
+          "name": "submit while approval is pending -> APPROVAL_MISMATCH",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "approve P then submit P' -> APPROVAL_MISMATCH",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "government_status still NOT_SUBMITTED",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "approve P then submit P succeeds, SUBMITTED_SIMULATED",
+          "passed": true,
+          "detail": "SUBMITTED_SIMULATED"
+        },
+        {
+          "name": "readiness 5/5 after approval",
+          "passed": true,
+          "detail": "{'done': 5, 'total': 5}"
+        },
+        {
+          "name": "approved payload cannot be replayed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "reject -> state back to READY_FOR_REVIEW",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "rejected payload -> submit blocked",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "re-requesting the same rejected payload is refused",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "government_status NOT_SUBMITTED after rejection",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "tool_modes": [
+        "fixture",
+        "live",
+        "simulated"
+      ],
+      "model_id": null,
+      "latency_ms": null,
+      "trace": [
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 3,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "prepare_communication",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "prepare_communication",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "document.added"
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": "new run"
+        },
+        {
+          "type": "tool.started",
+          "tool": "extract_document",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "extract_document",
+          "ms": 3916,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "get_masked_document_fields",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "get_masked_document_fields",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_document_consistency",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_document_consistency",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "retrieve_policy",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "retrieve_policy",
+          "ms": 0,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "check_requirements",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "check_requirements",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "reassess_case",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "reassess_case",
+          "ms": 2,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "plan.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "submit_mock_application",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.failed",
+          "tool": "submit_mock_application",
+          "ms": 0,
+          "error": "APPROVAL_MISMATCH",
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.started",
+          "tool": "request_approval",
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "tool.completed",
+          "tool": "request_approval",
+          "ms": 1,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "approval.required",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "case.updated",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        },
+        {
+          "type": "agent.completed",
+          "tool": null,
+          "ms": null,
+          "error": null,
+          "reason": null
+        }
+      ],
+      "ran_at": "2026-12-09T14:47:19+0400"
+    }
+  ]
+}
