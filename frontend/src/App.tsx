@@ -66,31 +66,54 @@ function Shell() {
   );
 }
 
+type Msg = { role: "user" | "ai"; text: string; meta?: string; openCase?: boolean };
+
 function Home({ planner, onCreated }: { planner: string; onCreated: (id: string) => void }) {
   const { t } = useI18n();
   const [goal, setGoal] = useState("");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
+  const [msgs, setMsgs] = useState<Msg[]>([]);
   const go = async (g: string) => {
-    if (!g.trim()) return;
-    setBusy(true); setErr("");
-    try { const c: CV = await api("/api/cases", { body: { goal: g } }); onCreated(c.id); }
-    catch (e: any) { setErr(e.message); setBusy(false); }
+    if (!g.trim() || busy) return;
+    setBusy(true); setErr(""); setGoal("");
+    setMsgs((m) => [...m, { role: "user", text: g }]);
+    try {
+      const r: any = await api("/api/assist", { body: { question: g } });
+      const meta = r.mode === "live" ? `AI · Bedrock ${r.model_id} · ${r.latency_ms} ms` : `AI unavailable (${r.error}) · keyword fallback, not AI`;
+      setMsgs((m) => [...m, { role: "ai", text: r.answer || (r.open_case ? "Opening your Golden Visa (graduate) case…" : ""), meta, openCase: r.open_case }]);
+      if (r.open_case) {
+        const c: CV = await api("/api/cases", { body: { goal: g } });
+        setTimeout(() => onCreated(c.id), 1800);
+        return;
+      }
+    } catch (e: any) { setErr(e.message); }
+    setBusy(false);
   };
   return (
     <div className="flex flex-col items-center justify-center pt-6 pb-10 gap-4">
-      <Globe state={busy ? "THINKING" : "IDLE"} size={380} />
+      <Globe state={busy ? "THINKING" : "IDLE"} size={msgs.length ? 220 : 380} />
       <h1 className="text-2xl text-light -mt-4">{t("tagline")}</h1>
+      {msgs.length > 0 && (
+        <div className="w-[min(680px,92vw)] space-y-2">
+          {msgs.map((m, i) => (
+            <div key={i} className={`card p-3 text-sm ${m.role === "user" ? "ms-12 bg-elevated" : "me-12"}`}>
+              <div dir="auto" className="whitespace-pre-wrap">{m.text}</div>
+              {m.meta && <div className="text-[10px] text-ink2 mt-1 flex gap-2 flex-wrap"><span className="badge">{m.meta}</span>
+                <span className="badge badge-soon">verify on u.ae / icp.gov.ae</span>{m.openCase && <span className="badge badge-ok">→ case opened</span>}</div>}
+            </div>))}
+          {busy && <div className="text-xs text-ink2 pulse inline-block px-2 rounded">…</div>}
+        </div>)}
       <div className="card w-[min(680px,92vw)] flex items-center gap-2 p-2">
         <button className="btn" disabled title={t("comingSoon")}>＋</button>
         <input value={goal} onChange={(e) => setGoal(e.target.value)} onKeyDown={(e) => e.key === "Enter" && go(goal)}
-          placeholder={t("prompt")} className="flex-1 bg-transparent outline-none px-2 py-2 text-ink placeholder:text-ink2" />
+          placeholder={t("prompt")} className="flex-1 bg-transparent outline-none px-2 py-2 text-ink placeholder:text-ink2" dir="auto" />
         <button className="btn" disabled title={t("comingSoon")}>🎙</button>
         <button className="btn btn-solid" disabled={busy || !goal.trim()} onClick={() => go(goal)}>{t("send")}</button>
       </div>
-      <button className="text-sm text-gold underline underline-offset-4" onClick={() => { setGoal(t("promptHint")); go(t("promptHint")); }}>
+      {msgs.length === 0 && <button className="text-sm text-gold underline underline-offset-4" onClick={() => go(t("promptHint"))}>
         “{t("promptHint")}”
-      </button>
+      </button>}
       <div className="flex gap-3 text-xs text-ink2">
         <span className="badge badge-soon">{t("explore")} · {t("comingSoon")}</span>
         <span className="badge badge-soon">{t("news")} · {t("comingSoon")}</span>

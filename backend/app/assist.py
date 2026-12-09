@@ -16,6 +16,8 @@ TOOL = {"tools": [{"toolSpec": {"name": "open_case", "description": "Open a Gold
             "reason": {"type": "string", "description": "one short sentence why this service matches"}},
             "required": ["service_id", "reason"]}}}}]}
 
+_MODEL = {}
+
 KEYWORDS = re.compile(r"golden|visa|residen|إقامة|الذهبية|اقامت|طلایی|ویزا", re.I)
 
 
@@ -24,7 +26,7 @@ def ask(cfg, question: str, client=None) -> dict:
     from .planners import discover_model_id
     t = time.time()
     try:
-        model = cfg.model_id or discover_model_id(cfg.region)
+        model = cfg.model_id or _MODEL.get("id") or _MODEL.setdefault("id", discover_model_id(cfg.region))
         br = client or boto3.client("bedrock-runtime", region_name=cfg.region)
         r = br.converse(modelId=model, system=[{"text": SYSTEM}],
                         messages=[{"role": "user", "content": [{"text": question[:1000]}]}],
