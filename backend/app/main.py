@@ -105,6 +105,26 @@ def create_app(cfg: Config | None = None, textract=None, bedrock_client=None) ->
                 "synthetic": bool(d["synthetic"]), "has_image": bool(d["file"]), "fields": fields,
                 "missing_fields": missing, "blocked": d["blocked"]}
 
+    MISSING = {"missing_document": "Document not uploaded", "not_analyzed": "Uploaded, not yet scanned",
+               "not_supplied": "Numeric GPA not shown on any document", "below_minimum": "GPA below synthetic minimum",
+               "not_enough_documents": "Need two documents with a name to compare", "name_mismatch": "Names differ"}
+    NEEDS = {"passport": "Passport copy", "degree_certificate": "Degree certificate",
+             "*": "Two documents showing your name"}
+
+    def checklist(cid, reqs):
+        done = {r["id"]: r for r in reqs}
+        out = []
+        for q in fx["policy"]["requirements"]:
+            r = done.get(q["id"])
+            dt = q["document_type"]
+            need = ("Degree certificate or GPA letter showing numeric GPA >= %s" % q.get("min_gpa")
+                    if isinstance(dt, list) else NEEDS.get(dt, dt))
+            reason = r["detail"].get("reason") if r else None
+            out.append({"id": q["id"], "text": q["text"], "needs": need, "synthetic": True,
+                        "status": r["status"] if r else "pending",
+                        "missing": None if (r and r["status"] == "pass") else (MISSING.get(reason, reason) if r else "Not checked yet")})
+        return out
+
     def case_view(case):
         cid = case["id"]
         reqs = repo.requirements(cid)
@@ -123,6 +143,7 @@ def create_app(cfg: Config | None = None, textract=None, bedrock_client=None) ->
                               "resolution_key": f"{r['id']}.{r['detail'].get('reason')}" if r["status"] != "pass" else None,
                               "resolution": RESOLUTIONS.get(f"{r['id']}.{r['detail'].get('reason')}")
                               if r["status"] != "pass" else None} for r in reqs],
+            "checklist": checklist(cid, reqs),
             "documents": [doc_view(case, d, reqs) for d in repo.documents(cid)],
             "drafts": repo.drafts(cid),
             "approvals": [{k: a[k] for k in ("id", "status", "payload_hash", "payload", "approved_by")}

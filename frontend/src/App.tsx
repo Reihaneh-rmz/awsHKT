@@ -98,7 +98,7 @@ function Home({ planner, onCreated }: { planner: string; onCreated: (id: string)
         <div className="w-[min(680px,92vw)] space-y-2">
           {msgs.map((m, i) => (
             <div key={i} className={`card p-3 text-sm ${m.role === "user" ? "ms-12 bg-elevated" : "me-12"}`}>
-              <div dir="auto" className="whitespace-pre-wrap">{m.text}</div>
+              <div dir="auto" className="whitespace-pre-wrap">{m.text.replace(/\*\*/g, "").replace(/^#+\s*/gm, "")}</div>
               {m.meta && <div className="text-[10px] text-ink2 mt-1 flex gap-2 flex-wrap"><span className="badge">{m.meta}</span>
                 <span className="badge badge-soon">verify on u.ae / icp.gov.ae</span>{m.openCase && <span className="badge badge-ok">→ case opened</span>}</div>}
             </div>))}

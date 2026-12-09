@@ -38,6 +38,8 @@ const D: Record<string, { en: string; ar: string }> = {
   nationality: { en: "Nationality", ar: "الجنسية" }, user: { en: "User", ar: "المستخدم" },
   noDoc: { en: "Not yet scanned", ar: "لم يُفحص بعد" }, noImage: { en: "No image (fixture data only)", ar: "لا توجد صورة (بيانات تجريبية فقط)" },
   pending: { en: "pending", ar: "قيد الانتظار" },
+  checklist: { en: "Requirements checklist", ar: "قائمة المتطلبات" }, needs: { en: "Needs", ar: "المطلوب" },
+  missingLabel: { en: "Missing", ar: "ناقص" },
   "task.T1": { en: "Confirm passport", ar: "تأكيد جواز السفر" }, "task.T2": { en: "Confirm degree", ar: "تأكيد الشهادة" },
   "task.T3": { en: "Provide numeric GPA evidence", ar: "تقديم إثبات المعدل الرقمي" },
   "task.T4": { en: "Check name consistency", ar: "فحص تطابق الاسم" },

@@ -15,7 +15,8 @@ export interface CaseView {
   id: string; goal: string; service_id: string; state: string; government_status: string; nationality: string;
   language: string; readiness: { done: number; total: number };
   deadline: { simulated_clock: string; label: string; visa_expiry_date: string; days_remaining: number };
-  tasks: Task[]; requirements: Req[]; documents: Doc[]; drafts: Draft[]; approvals: Approval[];
+  tasks: Task[]; requirements: Req[];
+  checklist: { id: string; text: string; needs: string; status: string; missing: string | null }[]; documents: Doc[]; drafts: Draft[]; approvals: Approval[];
   runs: { id: string; mode: string; model_id: string | null; status: string; reason: string | null }[];
   provider: { name: string; verified_contact: boolean }; running: boolean;
 }

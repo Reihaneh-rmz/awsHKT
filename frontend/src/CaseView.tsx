@@ -169,6 +169,21 @@ export default function CaseView({ id, autoRun, planner, cfg }: { id: string; au
           <span className="badge">{planner === "live" ? "LIVE · Bedrock" : "SCRIPTED"}</span>
           {err && <span className="text-err text-xs">{err}</span>}
         </div>
+        <div className="card p-4">
+          <div className="flex items-center gap-2 mb-2"><span className="text-light text-sm">☑ {t("checklist")}</span>
+            <span className="badge">{t("syntheticFixture")}</span>
+            <span className="text-[11px] text-ink2 ms-auto">{c.checklist.filter((x) => x.status === "pass").length}/{c.checklist.length}</span></div>
+          <ul className="space-y-1.5">
+            {c.checklist.map((x) => (
+              <li key={x.id} className="flex items-start gap-2 text-sm">
+                <span className={x.status === "pass" ? "text-ok" : x.status === "pending" ? "text-ink2" : x.status === "flag" ? "text-warn" : "text-err"}>
+                  {x.status === "pass" ? "✓" : x.status === "pending" ? "○" : x.status === "flag" ? "!" : "✗"}</span>
+                <span className="flex-1"><span className="text-ink">{x.id} · {t("req." + x.id)}</span>
+                  <span className="block text-[11px] text-ink2">{t("needs")}: {x.needs}</span>
+                  {x.missing && <span className={`block text-[11px] ${x.status === "pending" ? "text-ink2" : "text-err"}`}>{t("missingLabel")}: {x.missing}</span>}</span>
+              </li>))}
+          </ul>
+        </div>
         <div className="card p-3">
           <div className="flex gap-2 mb-3 flex-wrap">
             {c.documents.map((d) => (
