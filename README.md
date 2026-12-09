@@ -38,11 +38,16 @@ enforced by code, not by the model. Masking and allowlisting, raw-value name com
 the approval hash (sha256 of canonical JSON) all live in code.
 
 ## Limitations
-- Only the Golden Visa (graduate) journey exists; any goal text opens that case.
+- **AgentCore Runtime deploy was blocked by the event IAM policy.** `CreateAgentRuntime` is denied for the participant
+  role (`AccessDeniedException ... no identity-based policy allows the bedrock-agentcore:CreateAgentRuntime action`).
+  The app runs the same harness locally with real Bedrock. The AgentCore client code (`backend/app/agentcore_client.py`,
+  `agentcore/main.py`, `scripts/deploy_agentcore.py`) is included but stays disabled while no runtime is configured.
+- The home page sends questions to real Bedrock. It answers general questions and opens a case only for the one
+  supported service, Golden Visa (graduate). Other services are "Coming soon".
+- Uploading your own file is not implemented; "Upload" attaches the synthetic GPA letter sample.
 - Textract works on the two PNG fixtures; passport and injection documents have no image (fixture data).
-- "Upload" attaches a synthetic sample file; arbitrary file upload is not implemented.
 - Arabic covers UI chrome, roadmap, requirements and the draft; agent feed lines stay in English.
-- No AgentCore Runtime, Gateway or Memory (local harness and registry instead). No DynamoDB or S3.
+- No AgentCore Gateway or Memory (local tool registry and SQLite case store instead). No DynamoDB or S3.
 - Voice, news, service explorer, provider discovery, calendar: "Coming soon".
 - Bedrock model access on the hackathon account changed during the build (some models returned AccessDenied), so the app
   probes models with a real call and falls back automatically. If Bedrock is unreachable, use the Scripted planner.
