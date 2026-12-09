@@ -46,6 +46,10 @@ class ApprovalIn(BaseModel):
     submit: bool = True            # approve + run the simulated submission (False only for tests)
 
 
+class AskIn(BaseModel):
+    question: str
+
+
 class LangIn(BaseModel):
     language: str
 
@@ -147,6 +151,14 @@ def create_app(cfg: Config | None = None, textract=None, bedrock_client=None) ->
                 "sim_clock": fx["sim_clock"], "users": fx["users"], "test_hooks": cfg.enable_test_hooks,
                 "limits": vars(cfg.limits), "available_documents": [
                     {"id": d["id"], "type": d["type"]} for d in fx["documents"]]}
+
+    @app.post("/api/assist")
+    def assist(body: AskIn, u: str = Depends(user)):
+        from .assist import ask
+        q = body.question.strip()
+        if not q:
+            raise HTTPException(422, "question required")
+        return ask(cfg, q, bedrock_client)
 
     @app.post("/api/cases")
     def post_case(body: GoalIn, u: str = Depends(user)):
